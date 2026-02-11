@@ -1,0 +1,18 @@
+body.bg-light {
+    background-color: #323335 !important;
+
+}
+
+h6.text-center.text-muted.mt-2.mb-2 {
+    color: #fff !important;
+    font-size: 0.9rem; 
+    font-weight: 100;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+
+
+

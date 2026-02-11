@@ -1,0 +1,77 @@
+h6.text-center.text-muted.mt-2.mb-2 {
+    font-size: 0.9rem; 
+    font-weight: 100;
+    margin-top: -40px !important; 
+}
+
+.input-group {
+    border-bottom: 2px solid #ced4da;
+    padding: 10px 0;
+}
+
+.textfield{
+    position: relative;
+    top: -13px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+    outline: none;
+    font-size: 15px;
+    padding: 5px 10px;
+}
+
+
+.textfield:focus {
+    border-color: #86b7fe; 
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25); 
+}
+
+.submit{
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 8px !important;
+    outline: none;
+    width: 100%;
+    margin-top: -5px;
+    
+
+    
+}
+
+.submit:hover {
+    background-color: #0b5ed7;
+      outline: none;
+
+}
+
+.submit:active {
+    background-color: #0a58ca; 
+      outline: none;
+}
+
+.submit:focus {
+    outline: none;
+}
+
+
+
+
+.card {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) ;
+    border: none ; 
+    border-radius: 12px ;
+    
+}
+
+.submit {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}

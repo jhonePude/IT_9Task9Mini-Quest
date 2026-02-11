@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 4</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="lvl4.css">
+
+
+</head>
+<body class="bg-light">
+    
+    <br><br>
+    <div class="m-auto col-10 col-md-6 col-lg-6 d-flex flex-column" >
+      <div class="container mt-1 border-2">
+        <div class="row justify-content-center" >
+            <div class="col-11 col-sm-8 col-md-6 col-lg-12" >
+                <div class="card shadow-sm p-3 shadow-sm p-3 mb-5 bg-white rounded" >
+
+                    <div class="mb-2">
+                        <span class="badge badge-primary px-2 py-1 d-inline-flex align-items-center">
+                            <i class=""></i> Level 4
+                        </span>
+                    </div>
+
+                    <h4 class="card-title font-weight-bold">Form Validation</h4>
+                    
+                    <p class="card-text text-muted">
+                        Enter a name. Empty = error, filled = success.
+                    </p>
+
+                    <div class = "input-group">
+                        <p class="hero_name">Hero Name</p>
+                        <input type="text" class="textfield" placeholder="Type your name..." required></input>
+                        <br>
+                        <button type="button" class="submit">Submit Name</button>
+                        <p class="error"></p>
+                    </div>
+
+                    <div class="d-flex mt-2">
+                        <a href="lvl3.html" class="btn btn-secondary w-50 mr-2 ">Back</a>
+                        <a href="lvl5.html" class="btn btn-dark w-50">Next Level</a>
+                    </div>
+                </div>
+                <h6 class="text-center text-muted mt-2 mb-2">
+                    Screenshot #4: Show the GREEN success message with your name.
+                </h6>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
+
+
+<script>
+        const textfield = document.querySelector('.textfield');
+        const submitBtn = document.querySelector('.submit');
+        const errorDisplay = document.querySelector('.error');
+
+        submitBtn.addEventListener('click', () => {
+            if (textfield.value.trim() === '') {
+                errorDisplay.textContent = 'Please enter a name.';
+                errorDisplay.classList.add('text-danger');
+            } else {
+                errorDisplay.textContent = `Welcome, ${textfield.value}! ✅`;
+                errorDisplay.classList.remove('text-danger');
+                errorDisplay.classList.add('text-success');
+            }
+        });
+</script>

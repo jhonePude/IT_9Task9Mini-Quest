@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 6</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="lvl6.css">
+
+
+</head>
+<body class="bg-light">
+    
+    <br><br>
+    <div class="m-auto col-10 col-md-6 col-lg-6 d-flex flex-column" >
+      <div class="container mt-1 border-2">
+        <div class="row justify-content-center" >
+            <div class="col-11 col-sm-8 col-md-6 col-lg-12" >
+                <div class="card shadow-sm p-3 shadow-sm p-3 mb-5 bg-white rounded" >
+
+                    <div class="mb-2">
+                        <span class="badge badge-primary px-2 py-1 d-inline-flex align-items-center">
+                            <i class=""></i> Level 6
+                        </span>
+                    </div>
+
+                    <h4 class="card-title font-weight-bold">Conditionals: Pick the Correct Door</h4>
+                    
+                    <p class="card-text">
+                        Click a door. Only one is correct. Use <strong>if/else</strong>.
+                    </p>
+
+                    
+                    <div class ="input-group">
+                        <button type="button" class="door1"> <i class="fa-solid fa-door-open mr-2"> </i>Door 1</button>
+                        <button type="button" class="door2"><i class="fa-solid fa-door-open mr-2"> </i>Door 2</button>
+                        <button type="button" class="door3"> <i class="fa-solid fa-door-open mr-2"> </i>Door 3</button>
+                    </div>
+                    
+                    <div class="for-border">
+                        <div class="result-container">
+                                <p class="results">results here.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mt-2">
+                        <a href="lvl4.html" class="btn btn-secondary w-50 mr-2 "> <i class="fa-solid fa-arrow-left mr-2"> </i>Back</a>
+                        <a href="lvl1.html" class="btn btn-dark w-50"> <i class="fa-solid fa-rotate-right"></i> Restart (Level 1)</a>
+                    </div>
+                </div>
+                <h6 class="text-center text-muted mt-2 mb-2">
+                  Screenshot #6: Click a door and show the result message.
+                </h6>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
+
+
+<script>
+    const door1 = document.querySelector('.door1');
+    const door2 = document.querySelector('.door2');     
+    const door3 = document.querySelector('.door3');
+    const results = document.querySelector('.results');
+
+    let correct_door = Math.floor(Math.random() * 3) + 1;
+
+
+     results.innerHTML = "";
+
+    door1.addEventListener('click', () => {
+            
+
+        if (correct_door === 1) {
+            results.innerHTML = '<i class="fa-solid fa-trophy"></i> Correct! Quest Complete <i class="fa-solid fa-circle-check"></i>';
+        } else {
+            results.innerHTML = ' <i class="fa-solid fa-circle-xmark"></i> Wrong door. Try again!';
+        }
+    });
+
+    door2.addEventListener('click', () => {
+       
+
+        if (correct_door === 2) {
+            results.innerHTML = '<i class="fa-solid fa-trophy"></i> Correct! Quest Complete <i class="fa-solid fa-circle-check"></i>';
+        } else {
+            results.innerHTML = ' <i class="fa-solid fa-circle-xmark"></i> Wrong door. Try again!';
+        }
+    });
+
+    door3.addEventListener('click', () => {
+
+        if (correct_door === 3) {
+            results.innerHTML = '<i class="fa-solid fa-trophy"></i> Correct! Quest Complete <i class="fa-solid fa-circle-check"></i>';
+        } else {
+            results.innerHTML = ' <i class="fa-solid fa-circle-xmark"></i> Wrong door. Try again!';
+        }
+    });
+
+</script>

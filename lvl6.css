@@ -1,0 +1,99 @@
+h6.text-center.text-muted.mt-2.mb-2 {
+    font-size: 0.9rem; 
+    font-weight: 100;
+    margin-top: -40px !important; 
+}
+
+.card {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) ;
+    border: none ; 
+    border-radius: 12px ;
+    
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between; /* Pushes Door 1 to Left and Door 3 to Right */
+    align-items: center;
+    background-color: transparent; /* Removed yellow so you can see the alignment */
+    padding: 0px;
+    margin-bottom: 20px; 
+  
+}
+
+
+
+
+.input-group .door1,
+.input-group .door2,
+.input-group .door3{
+    
+    margin-top: 30px;
+    width: 32%; /* Calculated to fit 3 items with small gaps between them */
+    height: 40px; /* Give them some height so they look like doors */
+    margin: 0;   
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    color: white;
+}   
+    
+.input-group .door1{
+    background-color:#198754; 
+}
+
+.input-group .door2{
+    background-color: #ffc107; 
+    color: black;
+}
+
+.input-group .door3{
+    background-color: #dc3545; 
+}
+
+.input-group .door1:focus,
+.input-group .door2:focus,
+.input-group .door3:focus{
+    outline: none;
+}
+
+.input-group .door1:hover{
+ background-color: #157347;
+}
+.input-group .door2:hover{
+ background-color: #ffca2c;
+}
+.input-group .door3:hover{
+    background-color: #bb2d3b;
+}
+
+
+.result-container {
+    margin-top: -16px;
+    background-color: rgb(231, 226, 226);
+    padding-top: 15px;
+    padding-left: 12px;
+    height: 55px;
+    border-radius: 6px;
+    
+}
+
+.for-border {
+    margin-top: 10px;
+    margin-bottom: 9px;      
+    padding-bottom: 18px;    
+    border-bottom: 1px solid rgba(104, 100, 100, 0.756) !important;
+    height: auto;             
+}
+
+
+.btn.btn-dark.w-50 {
+    background-color: #212529 !important;
+    color: white;
+}
+
+.btn.btn-dark.w-50:hover {
+    background-color: #343a40 !important;
+    color: white;
+}

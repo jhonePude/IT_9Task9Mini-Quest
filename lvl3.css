@@ -1,0 +1,26 @@
+h6.text-center.text-muted.mt-2.mb-2 {
+    font-size: 0.9rem; 
+    font-weight: 100;
+    margin-top: -40px !important; 
+}
+
+.level-up-btn {
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.level-up-btn:hover {
+    background-color: #157347;
+}
+
+.card {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) ;
+    border: none ; 
+    border-radius: 12px ;
+    
+}

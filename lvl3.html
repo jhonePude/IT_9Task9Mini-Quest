@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 3</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="lvl3.css">
+
+
+</head>
+<body class="bg-light">
+    
+    <br><br>
+    <div class="m-auto col-10 col-md-6 col-lg-6 d-flex flex-column" >
+      <div class="container mt-1 border-2">
+        <div class="row justify-content-center" >
+            <div class="col-11 col-sm-8 col-md-6 col-lg-12" >
+                <div class="card shadow-sm p-3 shadow-sm p-3 mb-5 bg-white rounded" >
+
+                    <div class="mb-2">
+                        <span class="badge badge-primary px-2 py-1 d-inline-flex align-items-center">
+                            <i class="fa fa-tasks mr-2"></i> Level 1
+                        </span>
+                    </div>
+
+                    <h4 class="card-title font-weight-bold">JavaScript: Level Up</h4>
+                    
+                    <p class="card-text text-muted">
+                        Click the button to increase the level number.
+                    </p>
+                    
+                    <button type="button" class="level-up-btn "> <i class="fa-solid fa-circle-up ml-1 mr-2 "></i> Level up</button>
+                    <div class="d-flex mt-2">
+                        <a href="lvl2.html" class="btn btn-secondary w-50 mr-2 "> <i class="fa-solid fa-arrow-left mr-2"> </i>Back</a>
+                        <a href="lvl4.html" class="btn btn-dark w-50">Next Level <i class="fa-solid fa-arrow-right mr-2"> </i></a>
+                    </div>
+                </div>
+                <h6 class="text-center text-muted mt-2 mb-2">
+                    Screenshot #3: Click “Level Up” first, then screenshot (badge should change).
+                </h6>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
+
+
+<script>
+    const lvlbtn = document.querySelector('.level-up-btn');
+    const badge = document.querySelector('.badge');
+    const description = document.querySelector('.card-text');
+
+    let currentlevel = 1;
+
+    lvlbtn.addEventListener('click',()=>{
+        if(currentlevel < 6){
+            currentlevel++;
+            badge.innerHTML = `<i class="fa fa-tasks mr-2"></i> Level ${currentlevel}`;
+            description.innerHTML = ` <i class="fa-solid fa-circle-up ml-1 text-success"></i> You leveled up! Current Level:  ${currentlevel}`;
+        }
+    })
+
+</script>

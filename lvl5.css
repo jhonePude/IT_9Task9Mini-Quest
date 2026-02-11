@@ -1,0 +1,60 @@
+h6.text-center.text-muted.mt-2.mb-2 {
+    font-size: 0.9rem; 
+    font-weight: 100;
+    margin-top: -40px !important; 
+}
+
+.saying {
+    font-size: 0.9rem; 
+    font-weight: 100;
+    margin-top: -10px !important; 
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-bottom: 1px solid black;
+    padding: -10px 0;
+    margin-bottom: 10px;
+}
+
+.input-group .plus_btn,
+.input-group .minus_btn {
+
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+
+    padding: 10px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid #6c757d;
+    
+}
+
+.input-group .plus_btn:hover,
+.input-group .minus_btn:hover{
+    background-color: #6c757d;
+    color: white;
+    
+}
+
+.input-group .plus_btn:focus,
+.input-group .minus_btn:focus{
+    outline: none;
+}
+
+.results {
+    font-size: 18px;
+    min-width: 376px;
+    text-align: center;
+}
+
+
+.card {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) ;
+    border: none ; 
+    border-radius: 12px ;
+    
+}
